@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.TestRunner" time="34.655" tests="8" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="cucumber.features" value="src/test/resources/features/home.feature"/>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework\target\test-classes;C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework\target\classes;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-java\4.27.0\selenium-java-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-api\4.27.0\selenium-api-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.27.0\selenium-chrome-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.27.0\selenium-chromium-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-json\4.27.0\selenium-json-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.27.0\selenium-manager-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.27.0\selenium-devtools-v129-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.27.0\selenium-devtools-v130-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.27.0\selenium-devtools-v131-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.27.0\selenium-devtools-v85-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.27.0\selenium-edge-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.27.0\selenium-firefox-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-http\4.27.0\selenium-http-4.27.0.jar;C:\Users\jraluib\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.27.0\selenium-ie-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.27.0\selenium-remote-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar;C:\Users\jraluib\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\jraluib\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\jraluib\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\jraluib\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\jraluib\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\jraluib\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-api\1.44.1\opentelemetry-api-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-context\1.44.1\opentelemetry-context-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.44.1\opentelemetry-exporter-logging-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.44.1\opentelemetry-sdk-common-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.44.1\opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.44.1\opentelemetry-sdk-extension-autoconfigure-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.44.1-alpha\opentelemetry-api-incubator-1.44.1-alpha.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.44.1\opentelemetry-sdk-trace-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.44.1\opentelemetry-sdk-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.44.1\opentelemetry-sdk-metrics-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.44.1\opentelemetry-sdk-logs-1.44.1.jar;C:\Users\jraluib\.m2\repository\net\bytebuddy\byte-buddy\1.15.10\byte-buddy-1.15.10.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-os\4.27.0\selenium-os-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.27.0\selenium-safari-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-support\4.27.0\selenium-support-4.27.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\jraluib\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-testng\7.20.1\cucumber-testng-7.20.1.jar;C:\Users\jraluib\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\jraluib\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\jraluib\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\jraluib\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.vm.vendor" value="JetBrains s.r.o."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://openjdk.org/"/>
+    <property name="user.timezone" value="Asia/Manila"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="PH"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Android\Android Studio\jbr\bin"/>
+    <property name="sun.java.command" value="C:\Users\jraluib\AppData\Local\Temp\surefire5537480869625629022\surefirebooter-20261211232110804_3.jar C:\Users\jraluib\AppData\Local\Temp\surefire5537480869625629022 2026-12-11T23-21-10_647-jvmRun1 surefire-20261211232110804_1tmp surefire_0-20261211232110804_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="TestRunner"/>
+    <property name="surefire.test.class.path" value="C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework\target\test-classes;C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework\target\classes;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-java\4.27.0\selenium-java-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-api\4.27.0\selenium-api-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.27.0\selenium-chrome-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.27.0\selenium-chromium-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-json\4.27.0\selenium-json-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.27.0\selenium-manager-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.27.0\selenium-devtools-v129-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.27.0\selenium-devtools-v130-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.27.0\selenium-devtools-v131-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.27.0\selenium-devtools-v85-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.27.0\selenium-edge-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.27.0\selenium-firefox-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-http\4.27.0\selenium-http-4.27.0.jar;C:\Users\jraluib\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.27.0\selenium-ie-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.27.0\selenium-remote-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar;C:\Users\jraluib\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\jraluib\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\jraluib\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\jraluib\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\jraluib\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\jraluib\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-api\1.44.1\opentelemetry-api-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-context\1.44.1\opentelemetry-context-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.44.1\opentelemetry-exporter-logging-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.44.1\opentelemetry-sdk-common-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.44.1\opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.44.1\opentelemetry-sdk-extension-autoconfigure-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.44.1-alpha\opentelemetry-api-incubator-1.44.1-alpha.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.44.1\opentelemetry-sdk-trace-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.44.1\opentelemetry-sdk-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.44.1\opentelemetry-sdk-metrics-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.44.1\opentelemetry-sdk-logs-1.44.1.jar;C:\Users\jraluib\.m2\repository\net\bytebuddy\byte-buddy\1.15.10\byte-buddy-1.15.10.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-os\4.27.0\selenium-os-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.27.0\selenium-safari-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-support\4.27.0\selenium-support-4.27.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\jraluib\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-testng\7.20.1\cucumber-testng-7.20.1.jar;C:\Users\jraluib\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\jraluib\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\jraluib\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\jraluib\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\jraluib"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="C:\Program Files\Android\Android Studio\jbr"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="intellij.os.virtualization" value="none"/>
+    <property name="jbr.virtualization.information" value="Hyper-V role"/>
+    <property name="surefire.real.class.path" value="C:\Users\jraluib\AppData\Local\Temp\surefire5537480869625629022\surefirebooter-20261211232110804_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="cucumber.plugin" value="message:C:/Users/jraluib/AppData/Local/Temp/cucumber-16360442977389543839.ndjson"/>
+    <property name="java.runtime.version" value="25.0.3+-15898627-b508.16"/>
+    <property name="user.name" value="jraluib"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="surefire.failIfNoSpecifiedTests" value="false"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\jraluib\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\jraluib\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.3"/>
+    <property name="user.dir" value="C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\bin;C:\Python312\Scripts\;C:\Python312\;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Users\jraluib\AppData\Local\Author Software\nvm;C:\Users\jraluib\AppData\Local\Author Software\nvm\.nodejs;C:\Users\jraluib\AppData\Local\Microsoft\WindowsApps;C:\Users\jraluib\.dotnet\tools;C:\Tools\apache-maven-3.9.16\bin;C:\Program Files\Android\Android Studio\jbr\bin;C:\platform-tools;C:\Users\jraluib\AppData\Roaming\npm;C:\Users\jraluib\AppData\Local\Android\Sdk\platform-tools;C:\Users\jraluib\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\jraluib\AppData\Local\Android\Sdk\emulator;C:\Users\jraluib\AppData\Local\Android\Sdk\build-tools;C:\Users\jraluib\AppData\Local\Android\Sdk\emulator;;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="JetBrains s.r.o."/>
+    <property name="java.vm.version" value="25.0.3+-15898627-b508.16"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Home page shows all categories&quot;, &quot;demoqa home page&quot;](1)" classname="runner.TestRunner" time="5.585">
+    <system-out><![CDATA[
+@home @smoke
+Scenario: Home page shows all categories        &amp#27;[90m# src/test/resources/features/home.feature:11&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the demoqa home page&amp#27;[0m            &amp#27;[90m# stepdefinitions.HomeSteps.iAmOnTheHomePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe home page should show &amp#27;[0m&amp#27;[32m&amp#27;[1m6&amp#27;[0m&amp#27;[32m categories&amp#27;[0m   &amp#27;[90m# stepdefinitions.HomeSteps.theHomePageShouldShowCategories(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe home page should list the categories:&amp#27;[0m &amp#27;[90m# stepdefinitions.HomeSteps.theHomePageShouldListTheCategories(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | Elements                |
+    | Forms                   |
+    | Alerts, Frame & Windows |
+    | Widgets                 |
+    | Interactions            |
+    | Book Store Application  |
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Dec 11, 2026 11:21:14 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 11, 2026 11:21:14 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Header, banner and footer are displayed&quot;, &quot;demoqa home page&quot;](2)" classname="runner.TestRunner" time="4.909">
+    <system-out><![CDATA[
+@home
+Scenario: Header, banner and footer are displayed              &amp#27;[90m# src/test/resources/features/home.feature:21&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the demoqa home page&amp#27;[0m                           &amp#27;[90m# stepdefinitions.HomeSteps.iAmOnTheHomePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe site logo should be displayed&amp#27;[0m                       &amp#27;[90m# stepdefinitions.HomeSteps.theSiteLogoShouldBeDisplayed()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe training banner should be displayed&amp#27;[0m                  &amp#27;[90m# stepdefinitions.HomeSteps.theTrainingBannerShouldBeDisplayed()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe banner alt text should be &amp#27;[0m&amp#27;[32m&amp#27;[1m"Selenium Online Training"&amp#27;[0m &amp#27;[90m# stepdefinitions.HomeSteps.theBannerAltTextShouldBe(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe footer should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"TOOLSQA.COM"&amp#27;[0m                  &amp#27;[90m# stepdefinitions.HomeSteps.theFooterShouldContain(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:21:18 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 11, 2026 11:21:18 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Each category card links to and opens its page&quot;, &quot;demoqa home page&quot;](3)" classname="runner.TestRunner" time="3.973">
+    <system-out><![CDATA[
+@home
+Scenario Outline: Each category card links to and opens its page &amp#27;[90m# src/test/resources/features/home.feature:35&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the demoqa home page&amp#27;[0m                             &amp#27;[90m# stepdefinitions.HomeSteps.iAmOnTheHomePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe &amp#27;[0m&amp#27;[32m&amp#27;[1m"Elements"&amp#27;[0m&amp#27;[32m category should link to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/elements"&amp#27;[0m        &amp#27;[90m# stepdefinitions.HomeSteps.theCategoryShouldLinkTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the &amp#27;[0m&amp#27;[32m&amp#27;[1m"Elements"&amp#27;[0m&amp#27;[32m category&amp#27;[0m                            &amp#27;[90m# stepdefinitions.HomeSteps.iOpenTheCategory(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be navigated to a URL containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"/elements"&amp#27;[0m     &amp#27;[90m# stepdefinitions.HomeSteps.iShouldBeNavigatedToAUrlContaining(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:21:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 11, 2026 11:21:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Each category card links to and opens its page&quot;, &quot;demoqa home page&quot;](4)" classname="runner.TestRunner" time="3.599">
+    <system-out><![CDATA[
+@home
+Scenario Outline: Each category card links to and opens its page &amp#27;[90m# src/test/resources/features/home.feature:36&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the demoqa home page&amp#27;[0m                             &amp#27;[90m# stepdefinitions.HomeSteps.iAmOnTheHomePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe &amp#27;[0m&amp#27;[32m&amp#27;[1m"Forms"&amp#27;[0m&amp#27;[32m category should link to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/forms"&amp#27;[0m              &amp#27;[90m# stepdefinitions.HomeSteps.theCategoryShouldLinkTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the &amp#27;[0m&amp#27;[32m&amp#27;[1m"Forms"&amp#27;[0m&amp#27;[32m category&amp#27;[0m                               &amp#27;[90m# stepdefinitions.HomeSteps.iOpenTheCategory(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be navigated to a URL containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"/forms"&amp#27;[0m        &amp#27;[90m# stepdefinitions.HomeSteps.iShouldBeNavigatedToAUrlContaining(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:21:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 11, 2026 11:21:27 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Each category card links to and opens its page&quot;, &quot;demoqa home page&quot;](5)" classname="runner.TestRunner" time="3.652">
+    <system-out><![CDATA[
+@home
+Scenario Outline: Each category card links to and opens its page              &amp#27;[90m# src/test/resources/features/home.feature:37&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the demoqa home page&amp#27;[0m                                          &amp#27;[90m# stepdefinitions.HomeSteps.iAmOnTheHomePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe &amp#27;[0m&amp#27;[32m&amp#27;[1m"Alerts, Frame & Windows"&amp#27;[0m&amp#27;[32m category should link to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/alertsWindows"&amp#27;[0m &amp#27;[90m# stepdefinitions.HomeSteps.theCategoryShouldLinkTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the &amp#27;[0m&amp#27;[32m&amp#27;[1m"Alerts, Frame & Windows"&amp#27;[0m&amp#27;[32m category&amp#27;[0m                          &amp#27;[90m# stepdefinitions.HomeSteps.iOpenTheCategory(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be navigated to a URL containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"/alertsWindows"&amp#27;[0m             &amp#27;[90m# stepdefinitions.HomeSteps.iShouldBeNavigatedToAUrlContaining(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:21:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 11, 2026 11:21:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Each category card links to and opens its page&quot;, &quot;demoqa home page&quot;](6)" classname="runner.TestRunner" time="3.567">
+    <system-out><![CDATA[
+@home
+Scenario Outline: Each category card links to and opens its page &amp#27;[90m# src/test/resources/features/home.feature:38&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the demoqa home page&amp#27;[0m                             &amp#27;[90m# stepdefinitions.HomeSteps.iAmOnTheHomePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe &amp#27;[0m&amp#27;[32m&amp#27;[1m"Widgets"&amp#27;[0m&amp#27;[32m category should link to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/widgets"&amp#27;[0m          &amp#27;[90m# stepdefinitions.HomeSteps.theCategoryShouldLinkTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the &amp#27;[0m&amp#27;[32m&amp#27;[1m"Widgets"&amp#27;[0m&amp#27;[32m category&amp#27;[0m                             &amp#27;[90m# stepdefinitions.HomeSteps.iOpenTheCategory(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be navigated to a URL containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"/widgets"&amp#27;[0m      &amp#27;[90m# stepdefinitions.HomeSteps.iShouldBeNavigatedToAUrlContaining(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:21:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 11, 2026 11:21:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Each category card links to and opens its page&quot;, &quot;demoqa home page&quot;](7)" classname="runner.TestRunner" time="3.661">
+    <system-out><![CDATA[
+@home
+Scenario Outline: Each category card links to and opens its page &amp#27;[90m# src/test/resources/features/home.feature:39&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the demoqa home page&amp#27;[0m                             &amp#27;[90m# stepdefinitions.HomeSteps.iAmOnTheHomePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe &amp#27;[0m&amp#27;[32m&amp#27;[1m"Interactions"&amp#27;[0m&amp#27;[32m category should link to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/interaction"&amp#27;[0m &amp#27;[90m# stepdefinitions.HomeSteps.theCategoryShouldLinkTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the &amp#27;[0m&amp#27;[32m&amp#27;[1m"Interactions"&amp#27;[0m&amp#27;[32m category&amp#27;[0m                        &amp#27;[90m# stepdefinitions.HomeSteps.iOpenTheCategory(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be navigated to a URL containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"/interaction"&amp#27;[0m  &amp#27;[90m# stepdefinitions.HomeSteps.iShouldBeNavigatedToAUrlContaining(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:21:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 11, 2026 11:21:38 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Each category card links to and opens its page&quot;, &quot;demoqa home page&quot;](8)" classname="runner.TestRunner" time="4.655">
+    <system-out><![CDATA[
+@home
+Scenario Outline: Each category card links to and opens its page     &amp#27;[90m# src/test/resources/features/home.feature:40&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the demoqa home page&amp#27;[0m                                 &amp#27;[90m# stepdefinitions.HomeSteps.iAmOnTheHomePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe &amp#27;[0m&amp#27;[32m&amp#27;[1m"Book Store Application"&amp#27;[0m&amp#27;[32m category should link to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/books"&amp#27;[0m &amp#27;[90m# stepdefinitions.HomeSteps.theCategoryShouldLinkTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the &amp#27;[0m&amp#27;[32m&amp#27;[1m"Book Store Application"&amp#27;[0m&amp#27;[32m category&amp#27;[0m                  &amp#27;[90m# stepdefinitions.HomeSteps.iOpenTheCategory(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be navigated to a URL containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"/books"&amp#27;[0m            &amp#27;[90m# stepdefinitions.HomeSteps.iShouldBeNavigatedToAUrlContaining(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:21:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 11, 2026 11:21:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
