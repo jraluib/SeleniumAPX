@@ -9,8 +9,8 @@ Feature: Register
   @smoke
   Scenario: Successful register
     When I register with firstname "tomsmith" and lastname "SuperSecretPassword!"
-      And I enter my gender as "<gender> "
-      And I enter my email address "sam@yahoo" and mobile number "1211332"
+      And I enter my gender as "male"
+      And I enter my email address "sam@yahoo.com" and mobile number "9123456780"
       And I set my date of birth "01/01/1800"
       And I enter subject "Maths"
       And I select hobby "Sports"
@@ -18,9 +18,34 @@ Feature: Register
       And I enter current address "123 Main Street"
       And I select state "NCR" and city "Delhi"
       And I submit the registration form
-#    Then the registration should be successful
-#      And the confirmation title should be "Thanks for submitting the form"
-#
+    Then the registration should be successful
+    And the confirmation title should be "Thanks for submitting the form"
+    And the confirmation modal should show:
+    | Student Name   | tomsmith SuperSecretPassword!        |
+    | Student Email  | sam@yahoo.com                        |
+    | Gender         | Male                                 |
+    | Mobile         | 9876543210                           |
+    | Date of Birth  | 01 January,1800                      |
+    | Subjects       | Maths                                |
+    | Hobbies        | Sports                               |
+    | Picture        | sample.png                           |
+    | Address        | 123 Main Street                      |
+    | State and City | NCR Delhi                            |
+
+  #
+  Scenario: Negative
+    When I register with firstname "tomsmith" and lastname "SuperSecretPassword!"
+    And I enter my gender as "sampe"
+    And I enter my email address "sam@yahoo" and mobile number "1211332"
+    And I set my date of birth "01/01/1800"
+    And I enter subject "Maths"
+    And I select hobby "Sports"
+    And I upload picture "src/test/resources/testdata/sample.png"
+    And I enter current address "123 Main Street"
+    And I select state "NCR" and city "Delhi"
+    And I submit the registration form
+    Then the registration should not be successful
+
 
 
   @regression
@@ -34,8 +59,12 @@ Feature: Register
     And I enter current address "<address>"
     And I select state "<state>" and city "<city>"
     And I submit the registration form
-#    Then the registration should be successful
-#    And the confirmation title should be "Thanks for submitting the form"
+    Then the registration should be successful
+    And the confirmation title should be "Thanks for submitting the form"
+    And the confirmation modal should show:
+    | Student Name   | <firstName> <lastName> |
+    | Student Email  | <email>                       |
+    | Gender         | <gender>                                |
 
     Examples:
       | firstName | lastName | email                | gender | mobile     | dob         | subject | hobby   | address        | state   | city   |

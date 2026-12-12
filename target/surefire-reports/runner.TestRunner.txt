@@ -1,4 +1,15 @@
 -------------------------------------------------------------------------------
 Test set: runner.TestRunner
 -------------------------------------------------------------------------------
-Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 34.65 s -- in runner.TestRunner
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 37.92 s <<< FAILURE! -- in runner.TestRunner
+runner.TestRunner.runScenario["Successful register", "Register"](1) -- Time elapsed: 11.43 s <<< FAILURE!
+java.lang.AssertionError: 
+The following asserts failed:
+	Modal value for "Mobile" expected [9876543210] but found [9123456780],
+	Modal value for "Date of Birth" expected [01 January,1800] but found [12 December,2026],
+	Modal value for "Picture" expected [sample.png] but found []
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at stepdefinitions.RegisterSteps.theConfirmationModalShouldShow(RegisterSteps.java:95)
+	at ✽.the confirmation modal should show:(file:///C:/Users/jraluib/AndroidStudioProjects/selenium-cucumber-framework/src/test/resources/features/register.feature:23)
+

@@ -1,9 +1,14 @@
 package stepdefinitions;
 
+import io.cucumber.datatable.DataTable;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import org.testng.Assert;
+import org.testng.asserts.SoftAssert;
 import pages.RegisterPage;
+
+import java.io.File;
+import java.util.Map;
 /** Example steps. Each step just calls a page object. */
 public class RegisterSteps {
 
@@ -69,9 +74,24 @@ public class RegisterSteps {
     public void theRegistrationShouldBeSuccessful() {
         Assert.assertTrue(registerPage.isSubmissionSuccessful(), "Confirmation modal was not displayed");
     }
+    @Then("the registration should not be successful")
+    public void theRegistrationShouldNotBeSuccessful() {
+        Assert.assertTrue(registerPage.isConfirmationModalHidden(), "Confirmation modal is still visible");
+    }
 
     @Then("the confirmation title should be {string}")
     public void theConfirmationTitleShouldBe(String expected) {
         Assert.assertEquals(registerPage.getSubmissionSuccessTitle(), expected);
+    }
+    @Then("the confirmation modal should show:")
+    public void theConfirmationModalShouldShow(DataTable table) {
+        Assert.assertTrue(registerPage.isSubmissionSuccessful(), "Confirmation modal is not visible");
+
+        SoftAssert soft = new SoftAssert();
+        for (Map.Entry<String, String> row : table.asMap(String.class, String.class).entrySet()) {
+            soft.assertEquals(registerPage.getSubmittedValue(row.getKey()), row.getValue(),
+                    "Modal value for \"" + row.getKey() + "\"");
+        }
+        soft.assertAll();
     }
 }

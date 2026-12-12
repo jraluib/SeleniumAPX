@@ -1,0 +1,87 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      tags:
+        description: 'Cucumber tag filter, e.g. @smoke (leave empty to run everything)'
+        required: false
+        default: ''
+  schedule:
+    - cron: '0 3 * * *'           # nightly at 03:00 UTC
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-cd-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ------------------------------------------------------------------ CI
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: maven
+
+      - name: Run tests (headless)
+        run: >
+          mvn -B test -Dbrowser=chrome -Dheadless=true
+          ${{ github.event.inputs.tags && format('-Dcucumber.filter.tags="{0}"', github.event.inputs.tags) || '' }}
+
+      - name: Upload Cucumber report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: cucumber-report
+          path: |
+            target/cucumber-report.html
+            target/cucumber.json
+            target/surefire-reports/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  # ------------------------------------------------------------------ CD
+  # Publishes the Cucumber HTML report to GitHub Pages (main branch, nightly and manual runs only).
+  publish-report:
+    name: Publish report to GitHub Pages
+    needs: test
+    if: ${{ !cancelled() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: cucumber-report
+          path: report
+
+      - name: Prepare site
+        run: |
+          mkdir -p site
+          cp report/cucumber-report.html site/index.html
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

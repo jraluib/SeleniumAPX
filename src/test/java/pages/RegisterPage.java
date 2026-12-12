@@ -167,8 +167,17 @@ public class RegisterPage extends BasePage {
     public String getSubmissionSuccessTitle() {
         return waitForVisibility(successModalTitle).getText();
     }
-
+    /** Waits until the confirmation modal is gone (closed or removed from the page). */
+    public boolean isConfirmationModalHidden() {
+        return wait.until(ExpectedConditions.invisibilityOfElementLocated(successModal));
+    }
     public boolean isSubmissionSuccessful() {
         return waitForVisibility(successModal).isDisplayed();
+    }
+
+    /** Value shown in the confirmation modal for a row label, e.g. "Student Name" -> "John Smith". */
+    public String getSubmittedValue(String label) {
+        By value = By.xpath("//div[contains(@class,'modal-body')]//tr[td[1][normalize-space()='" + label + "']]/td[2]");
+        return waitForVisibility(value).getText().trim();
     }
 }
