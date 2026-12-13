@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.TestRunner" time="37.916" tests="4" errors="0" skipped="0" failures="1">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.TestRunner" time="29.184" tests="4" errors="0" skipped="0" failures="1">
   <properties>
     <property name="cucumber.features" value="src/test/resources/features/register.feature"/>
     <property name="java.specification.version" value="25"/>
@@ -16,7 +16,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="PH"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Android\Android Studio\jbr\bin"/>
-    <property name="sun.java.command" value="C:\Users\jraluib\AppData\Local\Temp\surefire3527870046421054498\surefirebooter-20261212211807694_3.jar C:\Users\jraluib\AppData\Local\Temp\surefire3527870046421054498 2026-12-12T21-18-07_541-jvmRun1 surefire-20261212211807694_1tmp surefire_0-20261212211807694_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\jraluib\AppData\Local\Temp\surefire17272361854885165022\surefirebooter-20261213130939519_3.jar C:\Users\jraluib\AppData\Local\Temp\surefire17272361854885165022 2026-12-13T13-09-39_365-jvmRun1 surefire-20261213130939519_1tmp surefire_0-20261213130939519_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="test" value="TestRunner"/>
     <property name="surefire.test.class.path" value="C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework\target\test-classes;C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework\target\classes;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-java\4.27.0\selenium-java-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-api\4.27.0\selenium-api-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.27.0\selenium-chrome-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.27.0\selenium-chromium-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-json\4.27.0\selenium-json-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.27.0\selenium-manager-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.27.0\selenium-devtools-v129-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.27.0\selenium-devtools-v130-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.27.0\selenium-devtools-v131-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.27.0\selenium-devtools-v85-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.27.0\selenium-edge-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.27.0\selenium-firefox-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-http\4.27.0\selenium-http-4.27.0.jar;C:\Users\jraluib\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.27.0\selenium-ie-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.27.0\selenium-remote-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar;C:\Users\jraluib\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\jraluib\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\jraluib\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\jraluib\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\jraluib\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\jraluib\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-api\1.44.1\opentelemetry-api-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-context\1.44.1\opentelemetry-context-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.44.1\opentelemetry-exporter-logging-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.44.1\opentelemetry-sdk-common-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.44.1\opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.44.1\opentelemetry-sdk-extension-autoconfigure-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.44.1-alpha\opentelemetry-api-incubator-1.44.1-alpha.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.44.1\opentelemetry-sdk-trace-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.44.1\opentelemetry-sdk-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.44.1\opentelemetry-sdk-metrics-1.44.1.jar;C:\Users\jraluib\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.44.1\opentelemetry-sdk-logs-1.44.1.jar;C:\Users\jraluib\.m2\repository\net\bytebuddy\byte-buddy\1.15.10\byte-buddy-1.15.10.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-os\4.27.0\selenium-os-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.27.0\selenium-safari-driver-4.27.0.jar;C:\Users\jraluib\.m2\repository\org\seleniumhq\selenium\selenium-support\4.27.0\selenium-support-4.27.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\jraluib\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\jraluib\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\jraluib\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jraluib\.m2\repository\io\cucumber\cucumber-testng\7.20.1\cucumber-testng-7.20.1.jar;C:\Users\jraluib\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\jraluib\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\jraluib\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\jraluib\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
@@ -34,10 +34,10 @@
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="intellij.os.virtualization" value="none"/>
     <property name="jbr.virtualization.information" value="Hyper-V role"/>
-    <property name="surefire.real.class.path" value="C:\Users\jraluib\AppData\Local\Temp\surefire3527870046421054498\surefirebooter-20261212211807694_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\jraluib\AppData\Local\Temp\surefire17272361854885165022\surefirebooter-20261213130939519_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="cucumber.plugin" value="message:C:/Users/jraluib/AppData/Local/Temp/cucumber-13857264600213318258.ndjson"/>
+    <property name="cucumber.plugin" value="message:C:/Users/jraluib/AppData/Local/Temp/cucumber-6022903735841501979.ndjson"/>
     <property name="java.runtime.version" value="25.0.3+-15898627-b508.16"/>
     <property name="user.name" value="jraluib"/>
     <property name="stdout.encoding" value="Cp1252"/>
@@ -65,11 +65,11 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="runScenario[&quot;Successful register&quot;, &quot;Register&quot;](1)" classname="runner.TestRunner" time="11.431">
-    <failure message="The following asserts failed:&#10;	Modal value for &quot;Mobile&quot; expected [9876543210] but found [9123456780],&#10;	Modal value for &quot;Date of Birth&quot; expected [01 January,1800] but found [12 December,2026],&#10;	Modal value for &quot;Picture&quot; expected [sample.png] but found []" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+  <testcase name="runScenario[&quot;Successful register&quot;, &quot;Register&quot;](1)" classname="runner.TestRunner" time="9.471">
+    <failure message="The following asserts failed:&#10;	Modal value for &quot;Mobile&quot; expected [9876543210] but found [9123456780],&#10;	Modal value for &quot;Date of Birth&quot; expected [01 January,1800] but found [13 December,2026],&#10;	Modal value for &quot;Picture&quot; expected [sample.png] but found []" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
 The following asserts failed:
 	Modal value for "Mobile" expected [9876543210] but found [9123456780],
-	Modal value for "Date of Birth" expected [01 January,1800] but found [12 December,2026],
+	Modal value for "Date of Birth" expected [01 January,1800] but found [13 December,2026],
 	Modal value for "Picture" expected [sample.png] but found []
 	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
 	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
@@ -105,7 +105,7 @@ Scenario: Successful register                                                   
     | State and City | NCR Delhi                     |
       &amp#27;[31mjava.lang.AssertionError: The following asserts failed:
 	Modal value for "Mobile" expected [9876543210] but found [9123456780],
-	Modal value for "Date of Birth" expected [01 January,1800] but found [12 December,2026],
+	Modal value for "Date of Birth" expected [01 January,1800] but found [13 December,2026],
 	Modal value for "Picture" expected [sample.png] but found []
 	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
 	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
@@ -113,21 +113,21 @@ Scenario: Successful register                                                   
 	at ✽.the confirmation modal should show:(file:///C:/Users/jraluib/AndroidStudioProjects/selenium-cucumber-framework/src/test/resources/features/register.feature:23)
 &amp#27;[0m
 
-    Embedding Successful register [image/png 80232 bytes]
+    Embedding Successful register [image/png 100709 bytes]
 
 ]]></system-out>
     <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
-Dec 12, 2026 9:18:11 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Dec 13, 2026 1:09:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 159
-Dec 12, 2026 9:18:11 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Dec 13, 2026 1:09:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;Negative&quot;, &quot;Register&quot;](2)" classname="runner.TestRunner" time="6.578">
+  <testcase name="runScenario[&quot;Negative&quot;, &quot;Register&quot;](2)" classname="runner.TestRunner" time="6.188">
     <system-out><![CDATA[
-@login
+@login @negative
 Scenario: Negative                                                              &amp#27;[90m# src/test/resources/features/register.feature:36&amp#27;[0m
   &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI open the application and go to register page&amp#27;[0m                          &amp#27;[90m# stepdefinitions.CommonSteps.iOpenTheApplicationRegister()&amp#27;[0m
   &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI register with firstname &amp#27;[0m&amp#27;[32m&amp#27;[1m"tomsmith"&amp#27;[0m&amp#27;[32m and lastname &amp#27;[0m&amp#27;[32m&amp#27;[1m"SuperSecretPassword!"&amp#27;[0m &amp#27;[90m# stepdefinitions.RegisterSteps.iLogInWith(java.lang.String,java.lang.String)&amp#27;[0m
@@ -142,13 +142,13 @@ Scenario: Negative                                                              
   &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI submit the registration form&amp#27;[0m                                            &amp#27;[90m# stepdefinitions.RegisterSteps.iSubmitTheRegistrationForm()&amp#27;[0m
   &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe registration should not be successful&amp#27;[0m                                &amp#27;[90m# stepdefinitions.RegisterSteps.theRegistrationShouldNotBeSuccessful()&amp#27;[0m
 ]]></system-out>
-    <system-err><![CDATA[Dec 12, 2026 9:18:21 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Dec 13, 2026 1:09:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 159
-Dec 12, 2026 9:18:21 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Dec 13, 2026 1:09:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;Different Profiles&quot;, &quot;Register&quot;](3)" classname="runner.TestRunner" time="12.174">
+  <testcase name="runScenario[&quot;Different Profiles&quot;, &quot;Register&quot;](3)" classname="runner.TestRunner" time="6.377">
     <system-out><![CDATA[
 @login @regression
 Scenario Outline: Different Profiles                                                 &amp#27;[90m# src/test/resources/features/register.feature:71&amp#27;[0m
@@ -169,13 +169,13 @@ Scenario Outline: Different Profiles                                            
     | Student Email | jane.doe@example.com |
     | Gender        | Female               |
 ]]></system-out>
-    <system-err><![CDATA[Dec 12, 2026 9:18:28 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Dec 13, 2026 1:09:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 159
-Dec 12, 2026 9:18:28 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Dec 13, 2026 1:09:57 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;Different Profiles&quot;, &quot;Register&quot;](4)" classname="runner.TestRunner" time="6.686">
+  <testcase name="runScenario[&quot;Different Profiles&quot;, &quot;Register&quot;](4)" classname="runner.TestRunner" time="6.109">
     <system-out><![CDATA[
 @login @regression
 Scenario Outline: Different Profiles                                                 &amp#27;[90m# src/test/resources/features/register.feature:72&amp#27;[0m
@@ -196,9 +196,9 @@ Scenario Outline: Different Profiles                                            
     | Student Email | alex.lee@example.com |
     | Gender        | Other                |
 ]]></system-out>
-    <system-err><![CDATA[Dec 12, 2026 9:18:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Dec 13, 2026 1:10:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 159
-Dec 12, 2026 9:18:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Dec 13, 2026 1:10:03 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 159.0.8154.58. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>

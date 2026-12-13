@@ -41,3 +41,17 @@ Report: `target/cucumber-report.html`
 3. Add step definitions in `stepdefinitions/` that call the page object.
 4. Run `mvn test`.
 
+
+Run in CI CD
+
+1. Go to github click Actions Tab and click CI?CD workflow then click Run Workflow
+
+
+2.Upon clicking you can select which branch and tag you can run
+ And check for cucumber-report
+
+How to get test results
+
+1. In folder go to C:\Users\jraluib\AndroidStudioProjects\selenium-cucumber-framework\target and check for cucumber-report.html
+
+

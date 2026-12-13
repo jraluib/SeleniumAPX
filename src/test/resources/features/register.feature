@@ -32,7 +32,7 @@ Feature: Register
     | Address        | 123 Main Street                      |
     | State and City | NCR Delhi                            |
 
-  #
+  @negative
   Scenario: Negative
     When I register with firstname "tomsmith" and lastname "SuperSecretPassword!"
     And I enter my gender as "sampe"
